@@ -34,5 +34,5 @@ npm run dev
 ## License
 MIT License
 
-### Author
+## Author
 Jhon Developer
