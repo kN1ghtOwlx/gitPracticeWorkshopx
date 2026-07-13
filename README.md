@@ -36,3 +36,5 @@ MIT License
 
 ## Author
 Jhon Developer
+
+### Basic Git Practices
